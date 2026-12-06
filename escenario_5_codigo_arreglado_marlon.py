@@ -17,14 +17,11 @@ Escenario 5: Control de Posicionamiento de Servomotores.
 ANGULOS_EJE_ROBOT = [45.5, 90.2, 12.3, 179.9] * 4000
 
 
-def procesar_coordenadas_servo() -> list[int]:
-    """Procesa las coordenadas de los servomotores
-
-    convirtiendo los ángulos flotantes a enteros
-    mediante casting directo y optimización temporal.
-    """
-    return [int(angulo) for angulo in ANGULOS_EJE_ROBOT]
+def procesar_coordenadas_servo(angulos=ANGULOS_EJE_ROBOT):
+    """Convierte ángulos flotantes a enteros mediante casting directo."""
+    return [int(angulo) for angulo in angulos]
 
 
-# Ejecutamos la medición del rendimiento temporal optimizado
-# %timeit procesar_coordenadas_servo()
+if __name__ == "__main__":
+    coordenadas = procesar_coordenadas_servo()
+    print(f"Coordenadas procesadas: {len(coordenadas)}")

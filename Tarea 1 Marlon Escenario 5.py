@@ -1,7 +1,13 @@
-def validar_seguridad(compuerta_cerrada, motor_detenido):
-    # Ambas condiciones deben ser verdaderas para operar
-    if compuerta_cerrada and motor_detenido:
-        print("Condición segura: Sistema autorizado para mantenimiento.")
+"""Módulo de validación de condiciones de seguridad en mantenimiento."""
 
-# Prueba de ejecución de la función refactorizada
-validar_seguridad(True, True)
+
+def validar_seguridad(compuerta_cerrada, motor_detenido):
+    """Valida que la compuerta esté cerrada y el motor detenido."""
+    if compuerta_cerrada and motor_detenido:
+        print(
+            "Condición segura: Sistema autorizado para mantenimiento."
+        )
+
+
+if __name__ == "__main__":
+    validar_seguridad(True, True)
